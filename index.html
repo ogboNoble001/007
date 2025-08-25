@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>007</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js" defer></script>
+    <script src="https://unpkg.com/lucide@latest" defer></script>
+  <link rel="stylesheet" href="style.css" type="text/css" media="all" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=Dosis:wght@200..800&family=Edu+NSW+ACT+Cursive:wght@400..700&family=Nata+Sans:wght@100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+</head>
+<body>
+<header class="header flex-row diff3 diff2 notAligned">
+  <div class="headerLogoDiv flex-row diff1 notAligned ">
+    <span data-lucide="trending-up" class="bold"></span>
+  <span class="logoTxt greenColor bold">VALORA</span>
+  </div>
+  <div class="notAligned">
+      <div class="profile flex-row bold">N</div>  
+  <div data-lucide="align-right" class="diff2 largeIcns"></div>
+  </div>
+</header>
+
+
+<main class="flex-col">
+  <div class="diff1  notAligned flex-row aifs">
+    <span class="muted">Home ></span>  <span class="muted">Account ></span> <span class="bold  greenColor">Dashboard</span>
+  </div>
+  
+  <span class="bold diff2">Dashboard Overview</span>
+  <div class="flex-row topIcns diff4">
+    <div class="smallDiv notAligned">
+      <div data-lucide="square-arrow-out-up-right" class="smallIcn">
+          </div>
+    </div>
+<div class="date-wrapper">
+  <input class="smallDiv notAligned diff1" type="date" value="2025-06-05" />
+  <div data-lucide="calendar" class="calendar-icon"></div>
+</div>
+<div class="smallDiv flex-row notAligned diff1 diff5">
+  <div data-lucide="plus" class="smallIcn">  </div>
+  <span>Add Property</span>
+</div>
+</div>
+<span class="greenColor bold muted diff2 ">Monthly Activity</span>
+<div class="secDiv flex-col diff4">
+  <div class="flex-row notAligned diff3">
+      <span class="bold diff2">Transactions and Invoices</span>
+      <div class="notAligned">
+        <div data-lucide="ellipsis">   </div>
+      </div>
+  </div>
+
+  <div class="flex-row diff3 notAligned">
+    <div class="flex-row diff1">
+      <img src="https://randomuser.me/api/portraits/men/4.jpg" alt="Random User" class="imGprofile notAligned">
+<div class="flex-col diff1-small">
+  <span class="bold">Andrea Reekado</span>
+  <span class="muted">15 Aug 2025 02:17 PM</span>
+</div>
+    </div>
+    <div class="flex-col aife diff1-small">
+      <span class=" bold cinzel">$120</span>
+      <span class="diff12 F5CBD4 bold">Expense</span>
+    </div>
+  </div>
+
+    <div class="flex-row diff3 notAligned">
+    <div class="flex-row diff1">
+      <img src="https://randomuser.me/api/portraits/men/7.jpg" alt="Random User" class="imGprofile notAligned">
+      <div class="flex-col diff1-small">
+        <span class="bold">Der'Louise Andrew</span>
+        <span class="muted">05 Jun 2025 12:03 AM</span>
+      </div>
+    </div>
+    <div class="notAligned flex-col aife diff1-small ">
+      <span class="bold notAligned cinzel">$310</span>
+      <span class="diff12 notAligned lightGreenColor bold">Income</span>
+    </div>
+  </div>
+</div>
+<div class="secDiv flex-col diff4">
+ 
+  <div class="flex-row diff3 notAligned ">
+    <div class="flex-row txtAndArrw diff1">
+      <div data-lucide="move-down-left"> </div>
+      <span class="bolder diff2 aibl">Monthly Income</span>
+    </div>
+    <div class="notAligned">
+     <div data-lucide="ellipsis">  </div>
+    </div>
+  </div>
+  <div class="flex-rowRev diff4">
+    <div class="flex-col diff11">
+          <span class="diff2 diff7">$7,672</span>
+    <div class="flex-row aibl diff1 greenColor">
+      <span class="notAligned smallIcn aibl diff1 diff8 aifs greenColor " data-lucide="trending-up">
+      </span>
+      <span class="bold aifs">Increase
+<span class=" bold muted">+6.4%</span></span>
+    </div>
+    </div>
+<div class="chart-scroll-wrapper">
+<canvas id="incomeChart"></canvas>
+</div>
+  </div>
+</div>
+<div class="secDiv flex-col diff4">
+ 
+  <div class="flex-row diff3 notAligned ">
+    <div class="flex-row txtAndArrw diff1">
+      <div data-lucide="move-up-right"> </div>
+      <span class="bolder diff2 aibl">Monthly Expense</span>
+    </div>
+    <div class="notAligned">
+     <div data-lucide="ellipsis">  </div>
+    </div>
+  </div>
+  <div class="flex-rowRev diff4">
+    <div class="flex-col diff11">
+          <span class="diff2 diff7">$2,377</span>
+    <div class="flex-row aibl diff1 decrease">
+      <span class="notAligned smallIcn aibl diff1 diff8 aifs decrease " data-lucide="trending-down">
+      </span>
+      <span class="bold aifs">Decrease
+<span class=" bold muted">-0.1%</span></span>
+    </div>
+    </div>
+
+
+
+<div class="chart-scroll-wrapper">
+  <canvas id="expenseChart"></canvas>
+</div>
+    
+
+  </div>
+</div>
+</main>
+  <script src="main.js" type="text/javascript" charset="utf-8" defer></script>
+  <!--<script src="https://cdn.lordicon.com/lordicon.js" defer> </script> -->
+
+</body>
+</html>
